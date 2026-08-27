@@ -6,8 +6,11 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '再入荷',
     companyName: '触媒コンポーネンツ',
-    subtitle: '在庫管理システム'
+    subtitle: '在庫管理システム',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開'
   },
 
   // Dashboard
@@ -106,12 +109,15 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '送信済み注文',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    leadTime: 'リードタイム',
+    days: '日',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -185,6 +191,33 @@ export default {
       change: '変化',
       trend: 'トレンド',
       period: '期間'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '再入荷',
+    description: '予算を設定し、需要予測に基づいて品目を再入荷します',
+    availableBudget: '利用可能な予算',
+    budgetHint: '再入荷に使える金額をドラッグして設定します',
+    recommendations: '再入荷の推奨',
+    recommendedBadge: '推奨',
+    selectedItems: '選択された品目',
+    estimatedCost: '推定コスト',
+    budgetRemaining: '残り予算',
+    overBudget: '予算超過',
+    placeOrder: '注文する',
+    orderPlaced: '再入荷注文を送信し、注文一覧に追加しました',
+    noItems: '再入荷できる予測品目がありません',
+    include: '含める',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      currentDemand: '現在の需要',
+      forecastedDemand: '予測需要',
+      unitCost: '単価',
+      quantity: '再入荷数量',
+      lineCost: '小計'
     }
   },
 
